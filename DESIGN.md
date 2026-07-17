@@ -21,10 +21,11 @@ White text on red/black fills, always.
 
 ## Typography
 
-One superfamily, committed contrast:
+One family, weight-driven contrast (sleek revision, 2026-07-17):
 
-- **Display**: Archivo Black — caps, clamp() scale, letter-spacing -0.01em. Jersey/terrace poster energy.
-- **Body/UI**: Archivo 400/600/700. Tabular numerals for scores.
+- **Display**: Archivo 800, sentence case, letter-spacing -0.02 to -0.03em. No all-caps headings; caps reserved for small labels (roles, table headers, WHEN/WHERE).
+- **Body/UI**: Archivo 400/500/600/700. Tabular numerals for scores.
+- Nav is white with a blur + hairline; heavy black blocks only in hero and footer. Pill buttons, 1px hairlines instead of boxes.
 
 Scale ratio ≥1.3. Body max width 68ch.
 
