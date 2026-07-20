@@ -1,8 +1,8 @@
 {
-  "pid": 76253,
-  "port": 36566,
-  "token": "a84329bd-f28d-4a97-ba3b-d927f98d3155",
-  "startedAt": "2026-07-20T17:47:07.527Z",
+  "pid": 78561,
+  "port": 48529,
+  "token": "72ba39f9-fbf5-4269-899a-447bebf1b107",
+  "startedAt": "2026-07-20T18:59:32.955Z",
   "serverPath": "/Users/matiasdeicas/.claude/skills/gstack/browse/src/server.ts",
   "mode": "launched",
   "configHash": "303a7eeccc03078b"
