@@ -178,6 +178,15 @@ h3 {
   color: var(--white);
 }
 
+/* ---------- Team page banner ---------- */
+
+.team-banner img {
+  width: 100%;
+  height: clamp(280px, 38vw, 480px);
+  object-fit: cover;
+  object-position: center 48%;
+}
+
 /* ---------- Social icon row (under hero) ---------- */
 
 .social-row {
