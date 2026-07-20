@@ -8,29 +8,27 @@
 <link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="site-nav">
-  <div class="wrap bar">
-    <a class="brand" href="index.html">
-      <img src="assets/logo.png" alt="Cornell Mundial FC crest">
-      <span>Cornell Mundial FC</span>
-    </a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="crest" href="index.html"><img src="assets/logo.png" alt="Cornell Mundial FC crest"></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav-menu">Menu</button>
-    <ul id="nav-menu">
+    <nav aria-label="Main">
+      <ul id="nav-menu">
       <li><a href="index.html">Home</a></li>
       <li><a href="team.html">Team</a></li>
       <li><a href="schedule.html">Schedule &amp; Results</a></li>
-      <li><a href="history.html">History</a></li>
+      <li><a href="history.html">Past Seasons</a></li>
       <li><a href="photos.html" aria-current="page">Photos</a></li>
       <li><a href="community.html">Community</a></li>
-      <li><a href="alumni.html">Alumni</a></li>
       <li><a href="contact.html">Contact</a></li>
-    </ul>
+      </ul>
+    </nav>
   </div>
 </header>
 
@@ -39,7 +37,7 @@
   <div class="page-head">
     <div class="wrap">
       <h1>Photos</h1>
-      <p>Match days, celebrations, and the squad. For the latest, follow <a href="https://www.instagram.com/cornellmundial/" style="color: inherit;">@cornellmundial on Instagram</a>.</p>
+      <p>Match days, celebrations, and the squad. For the latest, follow <a href="https://www.instagram.com/cornellmundial/">@cornellmundial on Instagram</a>.</p>
     </div>
   </div>
 
@@ -65,7 +63,7 @@
         <button type="button" data-full="assets/photos/dsc-0903.jpg"><img src="assets/photos/dsc-0903.jpg" alt="Kit photoshoot" loading="lazy"></button>
       </div>
 
-      <h2 class="mt-4" style="font-size: 1.4rem;">From the Archives</h2>
+      <h2 class="mt-4">From the Archives</h2>
       <p class="prose mt-2">Highlights from over a decade of Mundial football: 2019 &amp; 2018 Gorges Classic Champions (Ithaca, NY) &middot; 2018 National Tournament (Gulf Shores, AL) &middot; 2017 Regional Tournament (New Castle, DE) &middot; 2017 Kick It For Kids charity tournament &middot; 2013 Ivy League Champions. The full archive of older season galleries lives on in the club&rsquo;s records &mdash; ask a captain if you want a nostalgia tour.</p>
     </div>
   </section>
@@ -79,14 +77,10 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <div class="foot-row">
-      <img src="assets/logo.png" alt="">
-      <span class="motto">It&rsquo;s mundy baby</span>
-      <nav class="foot-links" aria-label="Footer">
-        <a href="contact.html">Contact</a>
-        <a href="https://www.instagram.com/cornellmundial/">Instagram</a>
-      </nav>
-    </div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="contact.html">Contact</a>
+      <a href="https://www.instagram.com/cornellmundial/">Instagram</a>
+    </nav>
     <p class="fine">Mundial FC is a registered student organization of Cornell University. With a founding principle of &ldquo;&hellip; any person &hellip; any study,&rdquo; Cornell is an <a href="https://hr.cornell.edu/about/workplace-rights/equal-education-and-employment">equal opportunity employer</a>.</p>
   </div>
 </footer>

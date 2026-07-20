@@ -2,7 +2,7 @@
 
 ## Theme
 
-Classic football-club program, modernized. Committed color strategy: carnelian red carries 30–50% of the surface (hero, callouts, footer). Pure white body background — warmth lives in the red and the photographs, never in a tinted bg.
+Matched to the club's live Weebly template (per Matias, 2026-07-19): centered crest header, centered letter-spaced uppercase nav with a dark box on the active tab, full-width hero photo with serif titles overlaid, centered red serif section headings, serif body in a centered column. Normal club-website register — NOT a marketing/landing-page structure.
 
 ## Color (OKLCH)
 
@@ -21,13 +21,11 @@ White text on red/black fills, always.
 
 ## Typography
 
-One family, weight-driven contrast (sleek revision, 2026-07-17):
+Weebly theme fonts, one consistent scale everywhere:
 
-- **Display**: Archivo 800, sentence case, letter-spacing -0.02 to -0.03em. No all-caps headings; caps reserved for small labels (roles, table headers, WHEN/WHERE).
-- **Body/UI**: Archivo 400/500/600/700. Tabular numerals for scores.
-- Nav is white with a blur + hairline; heavy black blocks only in hero and footer. Pill buttons, 1px hairlines instead of boxes.
-
-Scale ratio ≥1.3. Body max width 68ch.
+- **Headings**: Lora 500 — h1 ink centered (page titles), h2 red centered (sections), h3 ink centered.
+- **Body**: Gentium Book Plus 17px (the theme's Gentium Basic successor).
+- **Nav/labels**: Mulish, uppercase, 0.15em letter-spacing.
 
 ## Layout
 

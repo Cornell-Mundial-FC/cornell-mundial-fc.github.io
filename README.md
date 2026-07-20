@@ -9,10 +9,10 @@ Plain HTML/CSS/JS — no build step, no dependencies.
 - `index.html` — home: hero, tryouts, info session, about, photo preview
 - `team.html` — leadership, coaching staff, roster
 - `schedule.html` — home field info + results by season
-- `history.html` — past-seasons writeups (2010–present)
+- `history.html` — "Past Seasons": season writeups (2010–present) + alumni by class
 - `photos.html` — gallery with lightbox
 - `community.html` — Antonio Tsialas equipment drive, Kick it for Kids, Mark von Bucher Memorial Tournament
-- `alumni.html` — alumni by class
+- `alumni.html` — redirect stub to history.html#alumni (old URL kept alive)
 - `contact.html` — contacts, sponsorship, locations
 - `styles.css` / `site.js` — shared styles and behavior (mobile menu, lightbox)
 - `assets/` — crest + photos (downloaded from the old site)
@@ -37,3 +37,4 @@ Everything is plain HTML — edit the file and redeploy:
 - **Roster names**: `team.html` — replace the `TBA` cells.
 - **New results**: `schedule.html` — copy an existing table row.
 - **New season writeup**: `history.html` — copy a `<article class="season">` block.
+- **Alumni additions**: `history.html`, the `#alumni` section.

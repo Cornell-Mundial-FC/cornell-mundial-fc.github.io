@@ -8,29 +8,27 @@
 <link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="site-nav">
-  <div class="wrap bar">
-    <a class="brand" href="index.html">
-      <img src="assets/logo.png" alt="Cornell Mundial FC crest">
-      <span>Cornell Mundial FC</span>
-    </a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="crest" href="index.html"><img src="assets/logo.png" alt="Cornell Mundial FC crest"></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav-menu">Menu</button>
-    <ul id="nav-menu">
+    <nav aria-label="Main">
+      <ul id="nav-menu">
       <li><a href="index.html">Home</a></li>
       <li><a href="team.html">Team</a></li>
       <li><a href="schedule.html">Schedule &amp; Results</a></li>
-      <li><a href="history.html" aria-current="page">History</a></li>
+      <li><a href="history.html" aria-current="page">Past Seasons</a></li>
       <li><a href="photos.html">Photos</a></li>
       <li><a href="community.html">Community</a></li>
-      <li><a href="alumni.html">Alumni</a></li>
       <li><a href="contact.html">Contact</a></li>
-    </ul>
+      </ul>
+    </nav>
   </div>
 </header>
 
@@ -39,7 +37,7 @@
   <div class="page-head">
     <div class="wrap">
       <h1>Past Seasons</h1>
-      <p>More than a decade of Mundial football, season by season. For full match scores, see <a href="schedule.html" style="color: inherit;">Schedule &amp; Results</a>.</p>
+      <p>More than a decade of Mundial football, season by season &mdash; and the alumni who built the club. For full match scores, see <a href="schedule.html">Schedule &amp; Results</a>.</p>
     </div>
   </div>
 
@@ -120,18 +118,66 @@
     </div>
   </section>
 
+
+  <section class="section-tight" id="alumni">
+    <div class="wrap">
+      <h2>Mundial Alumni</h2>
+      <p class="center muted mb-3">Once Mundy, always Mundy.</p>
+      <div class="alumni-grid">
+        <div>
+          <h3>&rsquo;17</h3>
+          <ul>
+            <li>Adam Nessim</li><li>Alex Sommer</li><li>Andy Bales</li><li>Asher Mandel</li><li>Hollis Malkowski</li><li>Jack Fraser</li><li>Jaden Williams</li><li>Josh Beinhacker</li><li>Justin Pollack</li><li>Luke Stella</li><li>Daniel Postal</li><li>Sid Roberts</li><li>Stevin Bienfait</li><li>Yousef Hozayen</li><li>Zachary Chase</li>
+          </ul>
+        </div>
+        <div>
+          <h3>&rsquo;16</h3>
+          <ul>
+            <li>Alec Zbar</li><li>Aresh Mahtabfar</li><li>Chris Heagen</li><li>Dan Greenberg</li><li>Matt Fleischauer</li><li>Ruben Ghijsen</li><li>Skylar Erickson</li>
+          </ul>
+        </div>
+        <div>
+          <h3>&rsquo;15</h3>
+          <ul>
+            <li>Ben Halper</li><li>Ben Wormser</li><li>Billy Alford</li><li>Eric Bloom</li><li>Ethan Dysert</li><li>Jordan Pollack</li><li>Justin Orden</li><li>Matt Leeche</li><li>Nate Chapin</li><li>Will Bergen</li>
+          </ul>
+        </div>
+        <div>
+          <h3>&rsquo;14</h3>
+          <ul>
+            <li>Aaron Oder</li><li>Adrian Flores</li><li>Alex Zeleny</li><li>Chris Fallon</li><li>Chris Jacks</li><li>Jeffrey Pontell</li><li>Matthew McGuire</li><li>Miguel Hollander</li><li>Nathan Greene</li><li>Onur Illingi</li><li>Seth Harper</li><li>Will Ryan</li><li>Zach Sanders</li>
+          </ul>
+        </div>
+        <div>
+          <h3>&rsquo;13</h3>
+          <ul>
+            <li>Ante Kendes</li><li>Calvin Baldwin</li><li>Chase Tarantino</li><li>Damani Carter</li><li>Eric Stucker</li><li>Gil Heymann</li><li>James MacDonald</li><li>Kevin Braunscheidel</li><li>Luke Legakis</li><li>Matt Schiofet</li><li>Max Blumenthal</li><li>Steve Rosenfield</li><li>You-Sung Song</li>
+          </ul>
+        </div>
+        <div>
+          <h3>&rsquo;12</h3>
+          <ul>
+            <li>Pete Devlin</li><li>Matt Linderman</li><li>Dan Lopez</li><li>Dave Shippee</li><li>Eddie Reynolds</li><li>Greg Monte</li><li>Brandon Cook</li>
+          </ul>
+        </div>
+        <div>
+          <h3>&rsquo;11</h3>
+          <ul>
+            <li>Joe Nocciolino</li><li>Adam Golden</li><li>Dan Weissbard</li><li>Alex Tarantino</li><li>Ware Cady</li><li>Richie Shea</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <div class="foot-row">
-      <img src="assets/logo.png" alt="">
-      <span class="motto">It&rsquo;s mundy baby</span>
-      <nav class="foot-links" aria-label="Footer">
-        <a href="contact.html">Contact</a>
-        <a href="https://www.instagram.com/cornellmundial/">Instagram</a>
-      </nav>
-    </div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="contact.html">Contact</a>
+      <a href="https://www.instagram.com/cornellmundial/">Instagram</a>
+    </nav>
     <p class="fine">Mundial FC is a registered student organization of Cornell University. With a founding principle of &ldquo;&hellip; any person &hellip; any study,&rdquo; Cornell is an <a href="https://hr.cornell.edu/about/workplace-rights/equal-education-and-employment">equal opportunity employer</a>.</p>
   </div>
 </footer>
