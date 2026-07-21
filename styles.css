@@ -354,7 +354,7 @@ details.season-details summary:hover { color: var(--red); }
 details.season-details summary::before { content: "+"; display: inline-block; width: 1.3rem; color: var(--red); }
 details.season-details[open] summary::before { content: "−"; }
 details.season-details[open] { padding-bottom: var(--space-3); }
-details.season-details h3 { text-align: left; font-size: 1.1rem; }
+
 details.season-details p { margin-bottom: 0.8rem; }
 details.season-details p:last-child { margin-bottom: 0; }
 
